@@ -6,5 +6,5 @@ update-alternatives will take the new executable in a custom location, we will u
 
 | Command      | Description |
 | ----------- | ----------- |
-| update-alternatives --install [custom/location/where/new/binary/will/be/new-binary] [new-binary] [old-binary-to- impersonate]   [priority]   |        |
+| update-alternatives --install [custom/location/where/new/binary/will/be/new-binary] [new-binary] [old-binary-to- impersonate]   [priority]   |  install the new custom binary that will be replacing the old binary with a specified priority      |
 | Paragraph   | Text        |
