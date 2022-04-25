@@ -29,4 +29,11 @@ The config structure is broken down into this:
 
 | Command      | Description |
 | ----------- | ----------- |
-| update-alternatives --auto [binary]     | switch to auto mode for the specific binary altnerantives       |
+| update-alternatives --auto [binary]     | switch to auto mode for the specific binary alternatives       |
+
+
+## Removing alternatives
+| Command      | Description |
+| ----------- | ----------- |
+| sudo update-alternatives --remove [binary name] [alternative:location/to/binary]      | remove a specific alternative from a binary       |
+| sudo update-alternatives --remove-all [binary name]   |  remove all the available alternatives from the binary        |
