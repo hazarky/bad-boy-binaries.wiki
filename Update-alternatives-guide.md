@@ -4,7 +4,7 @@ if you have 2 or more versions of the same command, you can use update-alternati
 update-alternatives will take the new executable in a custom location, we will use **/usr/local/bin/**, to easily allow to add and remove all possible versions to the alternative database.
 
 
-| Syntax      | Description |
+| Command      | Description |
 | ----------- | ----------- |
-| Header      | Title       |
+| update-alternatives --install [custom/location/where/new/binary/will/be/new-binary] [new-binary] [old-binary-to- impersonate]      | Title       |
 | Paragraph   | Text        |
