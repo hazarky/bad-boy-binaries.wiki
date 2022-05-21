@@ -12,7 +12,6 @@
 ```
 sudo useradd pdiddy
 sudo usermod -a -G harvester pdiddy
-
 ```
 2. Verify that the pdiddy account is completely limited in permissions and make the account accessible without a password
 
