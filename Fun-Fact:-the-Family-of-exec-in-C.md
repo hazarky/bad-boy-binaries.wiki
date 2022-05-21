@@ -15,6 +15,7 @@ The family of exec in C are:
 Another way to execute that is not the exec family is **system();**
 
 Here is simplified idea of how they are different.
-- execve 
+- execve replaces the current process with a new process, running the command you specified as its first argument.
 ## Sources
 - https://www.mkssoftware.com/docs/man3/execl.3.asp
+- https://stackoverflow.com/questions/10068327/what-does-execve-do
