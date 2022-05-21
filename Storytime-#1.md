@@ -18,6 +18,8 @@ In version 2, I made more improvements like:
 - cleaning up known bugs
 
 ## The Final Form
+![final-form](https://github.com/hazarky/bad-boy-binaries/blob/main/img/final_form.jpg)
+
 The final form of these binaries is to inject my malicious code into the actual binaries developed by the developers themselves.
 From there it will be a lot more difficult from identifying if they are malicious or not.
 
