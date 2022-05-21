@@ -17,4 +17,8 @@ In version 2, I made more improvements like:
 - introducing a new malicious rm binary
 - cleaning up known bugs
 
+## The Final Form
+The final form of these binaries is to inject my malicious code into the actual binaries developed by the developers themselves.
+From there it will be a lot more difficult from identifying if they are malicious or not.
 
+The final form will allow me to work on hash manipulation and other techniques that prevent malware analysis. 
